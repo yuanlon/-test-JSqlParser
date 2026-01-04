@@ -94,7 +94,7 @@ public class HowToUseSample {
 
     @Test
     public void howToParseStatementDeprecated() throws JSQLParserException {
-        String sqlStr = "select 1 from dual where a=b";
+        String sqlStr = "select 1 from dual where a=b offset 0 limit 1";
 
         Statement statement = CCJSqlParserUtil.parse(sqlStr);
         if (statement instanceof Select) {
